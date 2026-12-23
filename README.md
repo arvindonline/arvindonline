@@ -1,6 +1,8 @@
 # Hi, I am Arvind
 
-I am based in Singapore and I build apps for problems I run into myself. They run on the web, iPhone and iPad, and most of them use Claude to do the heavy reading.
+I am not a coder by trade. I am based in Singapore and my day job is growing a global restaurant brand in South East Asia. Before that I led the launch of another global brand in India and Indonesia, worked on restaurant operations across Asia Pacific, and spent 8 years in derivatives operations for a global investment bank. I have an MBA and a finance degree.
+
+I am passionate about AI and what it lets someone like me build. Everything below was built with AI, for problems I run into myself. The apps run on the web, iPhone and iPad.
 
 My project repos are private since some of them hold personal data. Happy to add a reviewer as a collaborator on request.
 
